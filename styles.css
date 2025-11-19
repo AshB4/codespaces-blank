@@ -1,0 +1,16 @@
+   body {
+      padding-top: 40px;
+      font-family: 'Times New Roman', Times, serif;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .card {
+      border-radius: 12px;
+    }
+
+    .result-box {
+      margin-top: 20px;
+      font-size: 1.2rem;
+    }
